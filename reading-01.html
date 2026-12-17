@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <!-- ① 記事の概要：記事ごとに変更する -->
+  <meta name="description"
+        content="書きたいときに、書きたいことを。">
+
+  <!-- ② ブラウザのタブに表示されるタイトル -->
+  <title>書けない日があっても、いいじゃない。 | きょうもちょっと、余白。</title>
+
+  <!-- サイト全体で使う共通CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 記事ページ専用のCSS -->
+  <link rel="stylesheet" href="css/article.css">
+</head>
+
+<!-- 記事ページ専用のクラスを指定 -->
+<body class="article-page">
+
+  <!-- ========================
+       ③ ヘッダー
+       基本的には変更しなくてOK
+  ========================= -->
+
+  <header class="site-header">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark"
+            aria-hidden="true">✿</span>
+      <span>きょうもちょっと、余白。</span>
+    </a>
+
+    <button class="menu-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav">
+      <span class="menu-button-icon"
+            aria-hidden="true"></span>
+      メニュー
+    </button>
+
+    <nav class="site-nav" id="site-nav"
+         aria-label="メインナビゲーション">
+
+      <a href="index.html#today">今日のお題</a>
+      <a href="index.html#articles">読みもの</a>
+      <a href="index.html#companion">余白のおとも</a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- ========================
+       ④ 記事のメインエリア
+  ========================= -->
+
+  <main class="article-main">
+
+    <article class="article-content">
+
+      <!-- ⑤ カテゴリー名 -->
+      <p class="article-label">読みもの</p>
+
+
+      <!-- ⑥ 記事タイトル -->
+      <h1 class="article-title">
+        書けない日があっても、<br>
+        いいじゃない。
+      </h1>
+
+
+      <!-- ⑦ 記事本文 -->
+      <!-- pタグ1つで1つの段落になる -->
+
+      <div class="article-body">
+
+        <p>
+          日記を書こうと思っていたのに、<br>
+          気がついたら一日が終わっていた。
+        </p>
+
+        <p>
+          そんな日も、あると思う。
+        </p>
+
+        <p>
+          何を書けばいいのか分からない日。<br>
+          何も書きたくない日。
+        </p>
+
+        <p>
+          それも、自分の時間のひとつ。
+        </p>
+
+
+        <!-- ⑧ 記事内の小見出し -->
+        <!-- 必要なときだけ使用する -->
+
+        <h2>書くことは、義務じゃない。</h2>
+
+        <p>
+          ジャーナリングという、
+          自分の気持ちを文字にしてみる方法がある。
+        </p>
+
+        <p>
+          きれいな文章にしなくてもいいし、<br>
+          毎日続けなくてもいい。
+        </p>
+
+        <p>
+          書きたいときに、書きたいことを。
+        </p>
+
+        <p>
+          それくらいが、
+          ちょうどいいのかもしれない。
+        </p>
+
+      </div>
+
+
+      <!-- ⑨ 記事の終わりを示す小さな装飾 -->
+
+      <p class="article-end" aria-hidden="true">
+        ✿
+      </p>
+
+
+      <!-- ⑩ トップページの読みものへ戻る -->
+
+      <div class="article-back">
+        <a href="index.html#articles">
+          ← 読みものに戻る
+        </a>
+      </div>
+
+    </article>
+
+  </main>
+
+
+  <!-- ========================
+       ⑪ フッター
+       トップページと共通
+  ========================= -->
+
+  <footer class="site-footer">
+
+    <div class="section-width footer-inner">
+
+      <p class="footer-flower" aria-hidden="true">
+        ✿
+      </p>
+
+      <p class="footer-message">
+        何をしてもいいし、何もしなくてもいい。<br>
+        自分の時間を、少しだけ。<br>
+        まったり、ゆるっと
+      </p>
+
+      <a class="brand footer-brand"
+         href="index.html">
+
+         <span>きょうもちょっと、余白。</span>
+         <span class="brand-mark"
+              aria-hidden="true">✿</span>
+
+      </a>
+
+      <p class="copyright">
+        © 2026 きょうもちょっと、余白。
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ========================
+       ⑫ スマホ用メニューの開閉
+       記事ページ用のJavaScript
+  ========================= -->
+
+  <script>
+
+    const menuButton =
+      document.querySelector(".menu-button");
+
+    const siteNav =
+      document.querySelector("#site-nav");
+
+    menuButton.addEventListener("click", () => {
+
+      const isOpen =
+        siteNav.classList.toggle("is-open");
+
+      menuButton.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+      );
+
+    });
+
+    siteNav.querySelectorAll("a").forEach((link) => {
+
+      link.addEventListener("click", () => {
+
+        siteNav.classList.remove("is-open");
+
+        menuButton.setAttribute(
+          "aria-expanded", "false"
+        );
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="書いても、読んでも、何もしなくてもいい。きょうもちょっと、自分のための余白を楽しむ場所。">
+  <meta name="theme-color" content="#F8FAFB">
+  <title>きょうもちょっと、余白。</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="きょうもちょっと、余白。のトップへ">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <span>きょうもちょっと、余白。</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-button-icon" aria-hidden="true"></span>
+      メニュー
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+      <a href="#today">今日のお題</a>
+      <a href="#articles">読みもの</a>
+      <a href="#companion">余白のおとも</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ヒーローエリア -->
+    <section class="hero section-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">きょうもちょっと、<br>余白。</h1>
+        <p class="hero-lead">ゆるっと、まったり</p>
+        <a class="button" href="#today">ちょっとのぞいてみる？<span aria-hidden="true">→</span></a>
+        <p class="hero-note">書いてもいい。書かなくてもいい。<br>自分の時間を、少しだけ。</p>
+      </div>
+    
+    </section>
+
+    <!-- 今日のお題とチェック欄 -->
+    <section class="today-section" id="today" aria-labelledby="today-title">
+      <div class="section-width">
+        <div class="companion-heading">
+          <h2 id="today-title">今日のページ</h2>
+          <p class="section-intro">気が向いたら、ちょっとだけ。<br></p>
+        </div>
+
+        <div class="today-grid">
+          <article class="prompt-note">
+            <span class="tape" aria-hidden="true"></span>
+            <p class="note-label"><span aria-hidden="true">✦</span> 今日はどう？</p>
+            <p class="prompt-question" id="daily-prompt">最近うれしかったことは？</p>
+            <p class="note-hint">思い浮かんだことを、ひとつだけ。書かなくても大丈夫。</p>
+            <button class="text-button" id="new-prompt" type="button">
+              別のお題にする <span aria-hidden="true">↻</span>
+            </button>
+          </article>
+
+          <article class="questions-card">
+            <div class="questions-heading">
+              <div>
+                <p class="card-kicker">A GENTLE CHECK-IN</p>
+                <h3>気になることあった？</h3>
+              </div>
+              <time class="date-label" id="today-date"></time>
+            </div>
+
+            <div class="question-list">
+              <label class="question-row">
+                <input type="checkbox" name="journal-check" value="0">
+                <span class="custom-check" aria-hidden="true"></span>
+                <span>今日よかったこと</span>
+                <span class="row-number" aria-hidden="true">01</span>
+              </label>
+              <label class="question-row">
+                <input type="checkbox" name="journal-check" value="1">
+                <span class="custom-check" aria-hidden="true"></span>
+                <span>今、気になっていること</span>
+                <span class="row-number" aria-hidden="true">02</span>
+              </label>
+              <label class="question-row">
+                <input type="checkbox" name="journal-check" value="2">
+                <span class="custom-check" aria-hidden="true"></span>
+                <span>明日の自分へひとこと</span>
+                <span class="row-number" aria-hidden="true">03</span>
+              </label>
+            </div>
+
+            <p class="progress-copy" id="progress-copy" aria-live="polite">ひとつずつ、自分のペースで。</p>
+            <p class="privacy-note">チェックの状態は、このブラウザにだけ保存されます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 人気の記事 -->
+    <section class="reading-section" id="articles" aria-labelledby="articles-title">
+      <div class="section-width">
+        <div class="heading-row">
+          <div>
+            <h2 id="articles-title">ゆっくり読みたい記事</h2>
+          </div>
+          <p class="section-intro">知りたいときに、気になるところから。</p>
+        </div>
+
+        <div class="article-grid">
+          <article class="article-card article-sage">
+            <span class="article-number">01</span>
+            <span class="article-icon" aria-hidden="true">♪</span>
+            <p class="article-category">ひとり時間、何して過ごす？</p>
+            <h3>ひとり時間の過ごし方、<br>何もしない時間、好きなものに没頭する楽しさ。</h3>
+            <p class="article-status">記事は準備中です</p>
+          </article>
+          <article class="article-card article-cream">
+            <span class="article-number">02</span>
+            <span class="article-icon" aria-hidden="true">✎</span>
+            <p class="article-category">書けない日があっても、いいじゃない。</p>
+            <h3>ジャーナリングとは何か、<br>日記との違い、書くことが思いつかないときのヒント。</h3>
+            <p class="article-status">記事は準備中です</p>
+          </article>
+          <article class="article-card article-blue">
+            <span class="article-number">03</span>
+            <span class="article-icon" aria-hidden="true">⌁</span>
+            <p class="article-category">知らない世界を、ちょっとのぞいてみる。</p>
+            <h3>本や文具、趣味、<br>AIなど、自分の世界を広げてくれるもの。</h3>
+            <p class="article-status">記事は準備中です</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 余白のおとも -->
+    <section class="companion-section" id="companion">
+
+  <div class="companion-heading">
+     <h2>余白のおとも。</h2>
+    <p class="section-lead">
+      自分の時間に、ちょっとした楽しみを。
+    </p>
+  </div>
+
+  <div class="companion-grid">
+
+    <a href="#stationery" class="companion-card">
+      <span class="companion-icon" aria-hidden="true">✎</span>
+      <span class="companion-number">01 / STATIONERY</span>
+      <h3>文房具</h3>
+      <p>書くことが、少し楽しくなる道具。</p>
+      <span class="companion-link">のぞいてみる →</span>
+    </a>
+
+    <a href="#books" class="companion-card">
+      <span class="companion-icon" aria-hidden="true">▤</span>
+      <span class="companion-number">02 / BOOKS</span>
+      <h3>本・読みもの</h3>
+      <p>知らない世界に出会う一冊。</p>
+      <span class="companion-link">のぞいてみる →</span>
+    </a>
+
+    <a href="#mytime" class="companion-card">
+      <span class="companion-icon" aria-hidden="true">♫</span>
+      <span class="companion-number">03 / MY TIME</span>
+      <h3>ひとり時間</h3>
+      <p>音楽や飲み物、心地よいもの。</p>
+      <span class="companion-link">のぞいてみる →</span>
+    </a>
+
+    <a href="#digital" class="companion-card">
+      <span class="companion-icon" aria-hidden="true">✳</span>
+      <span class="companion-number">04 / DIGITAL</span>
+      <h3>デジタル・AI</h3>
+      <p>考えを広げる、新しい相棒。</p>
+      <span class="companion-link">のぞいてみる →</span>
+    </a>
+
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-width footer-inner">
+      <p class="footer-flower" aria-hidden="true">✿</p>
+      <p class="footer-message">何をしてもいいし、何もしなくてもいい。<br>自分の時間を、少しだけ。<br>まったり、ゆるっと</p>
+      <a class="brand footer-brand" href="#top">
+        <span>きょうもちょっと、余白。</span>
+        <span class="brand-mark" aria-hidden="true">✿</span>
+      </a>
+      <p class="copyright">© 2026 きょうもちょっと、余白。</p>
+    </div>
+  </footer>
+</body>
+</html>
