@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="知らない世界に出会う一冊。余白のおともになる本や読みものを紹介します。">
+
+  <title>本・読みもの | 余白を、少々。</title>
+
+  <!-- サイト共通のCSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 余白のおとも専用のCSS -->
+  <link rel="stylesheet" href="css/companion.css">
+</head>
+
+<body class="companion-page">
+
+  <!-- =========================
+       ヘッダー
+  ========================== -->
+
+  <header class="site-header">
+
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <span>余白を、少々。</span>
+    </a>
+
+    <button class="menu-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav">
+      <span class="menu-button-icon" aria-hidden="true"></span>
+      メニュー
+    </button>
+
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html#today">今日のお題</a>
+      <a href="index.html#articles">読みもの</a>
+      <a href="index.html#companion">余白のおとも</a>
+    </nav>
+
+  </header>
+
+
+  <!-- =========================
+       メインコンテンツ
+  ========================== -->
+
+  <main class="companion-main">
+
+    <div class="companion-content">
+
+      <!-- ページタイトル -->
+
+      <div class="companion-page-heading">
+
+        <p class="companion-label">余白のおとも。</p>
+
+        <h1 class="companion-title">本・読みもの</h1>
+
+        <p class="companion-subtitle">
+          知らない世界に出会う一冊。
+        </p>
+
+      </div>
+
+
+      <!-- 導入文 -->
+
+      <div class="companion-intro">
+
+        <p>
+          紙の手触り。<br>
+          ページをめくる音。<br>
+          文字を追いかける、ひとりの時間。
+        </p>
+
+        <p>
+          本を読む楽しみは、<br>
+          物語の中だけでもないらしい。
+        </p>
+
+      </div>
+
+
+      <!-- =========================
+           紹介カード一覧
+      ========================== -->
+
+      <div class="companion-items">
+
+        <!-- 紹介カード 01 -->
+
+        <article class="companion-item">
+
+          <div class="companion-item-visual visual-sage"
+               aria-hidden="true">
+            ▤
+          </div>
+
+          <div class="companion-item-body">
+
+            <p class="companion-item-number">01</p>
+
+            <h2 class="companion-item-title">
+              ほんとうのことを書く練習
+            </h2>
+
+            <p class="companion-item-author">
+              土門 蘭
+            </p>
+
+            <p class="companion-item-description">
+              上手に書くことよりも、素直に書くこと。
+            </p>
+
+            <p class="companion-item-more">
+              自分の言葉を探して
+              <span>（準備中）</span>
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- 紹介カード 02 -->
+
+        <article class="companion-item">
+
+          <div class="companion-item-visual visual-cream"
+               aria-hidden="true">
+            ▤
+          </div>
+
+          <div class="companion-item-body">
+
+            <p class="companion-item-number">02</p>
+
+            <h2 class="companion-item-title">
+              反応しない練習
+            </h2>
+
+            <p class="companion-item-author">
+              草薙 龍瞬
+            </p>
+
+            <p class="companion-item-description">
+              何にでも、いちいち反応しなくてもいいらしい。
+            </p>
+
+            <p class="companion-item-more">
+              心にも、ちょっと余白を
+              <span>（準備中）</span>
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- カードを増やす場合はここに追加 -->
+
+      </div>
+
+
+      <!-- ページの終わり -->
+
+      <div class="companion-end" aria-hidden="true">
+        ✿
+      </div>
+
+
+      <!-- トップページに戻る -->
+
+      <a href="index.html#companion"
+         class="companion-back">
+        ← 余白のおとも。に戻る
+      </a>
+
+    </div>
+
+  </main>
+
+
+  <!-- =========================
+       フッター
+  ========================== -->
+
+  <footer class="site-footer">
+
+    <div class="footer-inner section-width">
+
+      <p class="footer-message">
+        何をしてもいいし、何もしなくてもいい。<br>
+        自分の時間を、少しだけ。<br>
+        ゆるっと、まったり
+      </p>
+
+      <a href="index.html" class="brand footer-brand">
+        <span>余白を、少々。</span>
+        <span class="brand-mark" aria-hidden="true">✿</span>
+      </a>
+
+      <p class="copyright">
+        © 2026 余白を、少々。
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =========================
+       スマートフォン用メニュー
+  ========================== -->
+
+  <script>
+
+    const menuButton = document.querySelector(".menu-button");
+    const siteNav = document.querySelector(".site-nav");
+
+    menuButton.addEventListener("click", function () {
+
+      const isOpen = siteNav.classList.toggle("is-open");
+
+      menuButton.setAttribute("aria-expanded", isOpen);
+
+    });
+
+    siteNav.querySelectorAll("a").forEach(function (link) {
+
+      link.addEventListener("click", function () {
+
+        siteNav.classList.remove("is-open");
+
+        menuButton.setAttribute("aria-expanded", "false");
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>

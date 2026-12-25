@@ -1,4 +1,5 @@
 /* このファイルはページの見た目を担当します。 */
+@import url('https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&display=swap');
 :root {
   --paper: #F8FAFB;
   --ink: #33465A;
@@ -150,6 +151,8 @@ h3 {
 .hero h1 {
   margin: 0 0 22px;
   color: var(--ink);
+  font-family: "Klee One", var(--serif);
+  font-weight: 400;
   font-size: clamp(34px, 4.5vw, 54px);
   letter-spacing: 0.05em;
   line-height: 1.45;
@@ -162,7 +165,14 @@ h3 {
   font-size: 17px;
   line-height: 2;
 }
-
+/* 余白のコンセプト文 */
+.hero-concept {
+  margin: 0 0 32px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+}
 .button {
   display: inline-flex;
   min-height: 50px;
@@ -566,7 +576,41 @@ h3 {
   font-size: 11px;
 }
 
+/* =================================
+   記事カードのリンク設定
+================================= */
 
+/* リンクが設定された記事カード */
+a.article-card {
+  display: block;
+  cursor: pointer;
+
+  /* 動きを滑らかにする */
+  transition: transform 0.25s ease,
+              border-color 0.25s ease;
+}
+
+/* マウスを乗せたとき */
+a.article-card:hover {
+
+  /* カードを3px上に移動 */
+  transform: translateY(-3px);
+
+  /* 枠線の色を変更 */
+  border-color: #BFCED8;
+}
+
+/* リンクの案内文字 */
+a.article-card .article-status {
+  color: #71899A;
+}
+
+/* 動きを控えたい人への配慮 */
+@media (prefers-reduced-motion: reduce) {
+  a.article-card:hover {
+    transform: none;
+  }
+}
 /* =========================
    余白のおとも
 ========================= */
